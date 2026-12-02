@@ -1,0 +1,60 @@
+# Model routing. Edit model ids / aliases / task mappings here; no code changes needed.
+# After editing, run:  bbh models sync-agents   (rewrites `model:` in .claude/agents/*.md)
+#
+# Tiers:
+#   reasoning - deep analysis, strategy, architecture, plan + review (Opus-class)
+#   execution - implementation and execution of approved plans   (Sonnet-class)
+#   light     - small, bounded, low-complexity tasks              (Haiku-class)
+schema_version: 1
+
+tiers:
+  reasoning:
+    alias: opus          # value written to .claude/agents/*.md (`model:`)
+    model_id: claude-opus-5-5
+  execution:
+    alias: sonnet
+    model_id: claude-sonnet-5-5
+  light:
+    alias: haiku
+    model_id: claude-haiku-5-5
+
+# task type -> tier. Unknown task types are an error; there is no default tier.
+routing:
+  research_strategy: reasoning
+  architecture_decision: reasoning
+  attack_surface_prioritization: reasoning
+  vulnerability_analysis: reasoning
+  investigation_planning: reasoning
+  plan_review: reasoning
+  unresolved_issue_review: reasoning
+  implementation: execution
+  workflow_execution: execution
+  test_fixing: execution
+  script_writing: execution
+  formatting: light
+  simple_edit: light
+  docs_update: light
+  data_extraction: light
+
+# Claude Code subagents (.claude/agents/<name>.md) -> tier
+agents:
+  planner: reasoning
+  reviewer: reasoning
+  implementer: execution
+  light-worker: light
+
+# Opus plans + defines acceptance criteria -> Sonnet executes -> Opus reviews.
+pipeline:
+  - stage: plan
+    task: investigation_planning
+    output: plan with explicit acceptance criteria
+  - stage: execute
+    task: workflow_execution
+    output: results mapped to each acceptance criterion
+  - stage: review
+    task: plan_review
+    when: complex results or unresolved issues only
+
+# Haiku may run independent subtasks in parallel when they are small and bounded.
+parallel:
+  light_max_parallel: 4

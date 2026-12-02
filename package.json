@@ -1,0 +1,23 @@
+{
+  "name": "bbh-js",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline JavaScript/frontend analysis and scope guard for the bug bounty research harness",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test --test-reporter=dot \"js/test/*.test.js\"",
+    "lint": "eslint js",
+    "typecheck": "tsc -p js/tsconfig.json"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "typescript": "^5.5.0"
+  }
+}

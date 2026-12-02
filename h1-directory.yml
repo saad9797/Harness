@@ -1,0 +1,616 @@
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - link "Skip to main content >" [ref=e8] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=e9]:
+        - link "Go back to homepage" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "Hackerone logo" [ref=e12]
+        - generic [ref=e14]:
+          - link [ref=e17] [cursor=pointer]:
+            - /url: /hacktivity/overview
+          - link [ref=e24] [cursor=pointer]:
+            - /url: /opportunities/all
+          - link [ref=e31] [cursor=pointer]:
+            - /url: /directory/programs
+          - link [ref=e38] [cursor=pointer]:
+            - /url: /leaderboard
+    - generic [ref=e43]:
+      - link [ref=e44] [cursor=pointer]:
+        - /url: https://www.hackerone.com
+        - strong [ref=e50]: Learn more about HackerOne
+      - link "Log in" [ref=e52] [cursor=pointer]:
+        - /url: /users/sign_in
+  - main [ref=e55]:
+    - generic [ref=e56]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - heading "Directory" [level=2] [ref=e63]
+          - generic [ref=e64]: Find new hackable targets or contact information to report vulnerabilities you’ve already found.
+        - searchbox "Search Directory" [ref=e75]
+      - generic [ref=e77]:
+        - generic [ref=e79]:
+          - heading "Program features" [level=5] [ref=e80]
+          - generic [ref=e81]:
+            - checkbox "IBB" [ref=e82] [cursor=pointer]
+            - text: IBB
+            - generic [ref=e83] [cursor=pointer]
+          - generic [ref=e91]:
+            - checkbox "Offers bounties" [checked] [ref=e92] [cursor=pointer]
+            - text: Offers bounties
+            - generic [ref=e93] [cursor=pointer]
+          - generic [ref=e101]:
+            - checkbox "High response efficiency" [ref=e102] [cursor=pointer]
+            - text: High response efficiency
+            - generic [ref=e103] [cursor=pointer]
+          - generic [ref=e111]:
+            - checkbox "Managed by HackerOne" [ref=e112] [cursor=pointer]
+            - text: Managed by HackerOne
+            - generic [ref=e113] [cursor=pointer]
+          - generic [ref=e121]:
+            - checkbox "Offers retesting" [ref=e122] [cursor=pointer]
+            - text: Offers retesting
+            - generic [ref=e123] [cursor=pointer]
+          - generic [ref=e131]:
+            - checkbox "Active program" [checked] [ref=e132] [cursor=pointer]
+            - text: Active program
+            - generic [ref=e133] [cursor=pointer]
+          - generic [ref=e141]:
+            - checkbox "Collaboration" [ref=e142] [cursor=pointer]
+            - text: Collaboration
+            - generic [ref=e143] [cursor=pointer]
+          - separator [ref=e151]
+          - heading "Asset type" [level=5] [ref=e152]
+          - generic [ref=e153]:
+            - radio "Any" [checked] [ref=e154] [cursor=pointer]
+            - text: Any
+          - generic [ref=e155]:
+            - radio "CIDR" [ref=e156] [cursor=pointer]
+            - text: CIDR
+          - generic [ref=e157]:
+            - radio "Domain" [ref=e158] [cursor=pointer]
+            - text: Domain
+          - generic [ref=e159]:
+            - 'radio "iOS: App Store" [ref=e160] [cursor=pointer]'
+            - text: "iOS: App Store"
+          - generic [ref=e161]:
+            - 'radio "iOS: TestFlight" [ref=e162] [cursor=pointer]'
+            - text: "iOS: TestFlight"
+          - generic [ref=e163]:
+            - 'radio "iOS: .ipa" [ref=e164] [cursor=pointer]'
+            - text: "iOS: .ipa"
+          - generic [ref=e165]:
+            - 'radio "Android: Play Store" [ref=e166] [cursor=pointer]'
+            - text: "Android: Play Store"
+          - generic [ref=e167]:
+            - 'radio "Android: .apk" [ref=e168] [cursor=pointer]'
+            - text: "Android: .apk"
+          - generic [ref=e169]:
+            - 'radio "Windows: Microsoft Store" [ref=e170] [cursor=pointer]'
+            - text: "Windows: Microsoft Store"
+          - generic [ref=e171]:
+            - radio "Source Code" [ref=e172] [cursor=pointer]
+            - text: Source Code
+          - generic [ref=e173]:
+            - radio "Executable" [ref=e174] [cursor=pointer]
+            - text: Executable
+          - generic [ref=e175]:
+            - radio "Smart Contract" [ref=e176] [cursor=pointer]
+            - text: Smart Contract
+          - generic [ref=e177]:
+            - radio "Wildcard" [ref=e178] [cursor=pointer]
+            - text: Wildcard
+          - generic [ref=e179]:
+            - radio "IP Address" [ref=e180] [cursor=pointer]
+            - text: IP Address
+          - generic [ref=e181]:
+            - radio "Hardware" [ref=e182] [cursor=pointer]
+            - text: Hardware
+          - generic [ref=e183]:
+            - radio "Other Asset" [ref=e184] [cursor=pointer]
+            - text: Other Asset
+          - generic [ref=e185]:
+            - radio "AI Model" [ref=e186] [cursor=pointer]
+            - text: AI Model
+          - generic [ref=e187]:
+            - radio "API" [ref=e188] [cursor=pointer]
+            - text: API
+          - generic [ref=e189]:
+            - radio "AWS Account" [ref=e190] [cursor=pointer]
+            - text: AWS Account
+          - generic [ref=e191]:
+            - radio "Azure Account" [ref=e192] [cursor=pointer]
+            - text: Azure Account
+        - generic [ref=e197]:
+          - table [ref=e198]:
+            - rowgroup [ref=e199]:
+              - row [ref=e200]:
+                - columnheader "Program" [ref=e201]:
+                  - strong [ref=e202]: Program
+                - columnheader "Launch date" [ref=e203] [cursor=pointer]:
+                  - strong [ref=e204]: Launchdate
+                - columnheader "Reports resolved" [ref=e211] [cursor=pointer]:
+                  - strong [ref=e212]: Reportsresolved
+                - columnheader "Bounties minimum" [ref=e219] [cursor=pointer]:
+                  - strong [ref=e220]: Bountiesminimum
+                - columnheader "Bounties average" [ref=e227] [cursor=pointer]:
+                  - strong [ref=e228]: Bountiesaverage
+            - rowgroup [ref=e235]:
+              - row [ref=e236]:
+                - cell "security HackerOne Managed Retesting Collaboration" [ref=e237]:
+                  - generic [ref=e238]:
+                    - img "security" [ref=e242]
+                    - generic [ref=e243]:
+                      - strong [ref=e247] [cursor=pointer]:
+                        - link "HackerOne" [ref=e249]:
+                          - /url: /security?type=team
+                      - generic [ref=e250]:
+                        - generic [ref=e251]: Managed
+                        - generic [ref=e255]: Retesting
+                        - generic [ref=e258]: Collaboration
+                - cell "11 / 2013" [ref=e261]
+                - cell "1045" [ref=e262]
+                - cell "$200" [ref=e263]
+                - cell "$500-$550" [ref=e267]:
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: $500
+                    - text: "-"
+                    - generic [ref=e271]: $550
+              - row [ref=e273]:
+                - cell "phabricator Phabricator Collaboration" [ref=e274]:
+                  - generic [ref=e275]:
+                    - img "phabricator" [ref=e279]
+                    - generic [ref=e280]:
+                      - strong [ref=e284] [cursor=pointer]:
+                        - link "Phabricator" [ref=e286]:
+                          - /url: /phabricator?type=team
+                      - generic [ref=e287]: Collaboration
+                - cell "12 / 2013" [ref=e291]
+                - cell "56" [ref=e292]
+                - cell "$300" [ref=e293]
+                - cell "$300" [ref=e297]
+              - row [ref=e300]:
+                - cell "cloudflare Cloudflare Public Bug Bounty Retesting Collaboration" [ref=e301]:
+                  - generic [ref=e302]:
+                    - img "cloudflare" [ref=e306]
+                    - generic [ref=e307]:
+                      - strong [ref=e311] [cursor=pointer]:
+                        - link "Cloudflare Public Bug Bounty" [ref=e313]:
+                          - /url: /cloudflare?type=team
+                      - generic [ref=e314]:
+                        - generic [ref=e315]: Retesting
+                        - generic [ref=e318]: Collaboration
+                - cell "04 / 2014" [ref=e321]
+                - cell "456" [ref=e322]
+                - cell "$0" [ref=e323]
+                - cell "$250-$350" [ref=e327]:
+                  - generic [ref=e328]:
+                    - generic [ref=e329]: $250
+                    - text: "-"
+                    - generic [ref=e331]: $350
+              - row [ref=e333]:
+                - cell "wordpress WordPress Collaboration" [ref=e334]:
+                  - generic [ref=e335]:
+                    - img "wordpress" [ref=e339]
+                    - generic [ref=e340]:
+                      - strong [ref=e344] [cursor=pointer]:
+                        - link "WordPress" [ref=e346]:
+                          - /url: /wordpress?type=team
+                      - generic [ref=e347]: Collaboration
+                - cell "04 / 2017" [ref=e351]
+                - cell "-" [ref=e352]
+                - cell "$10" [ref=e353]
+                - cell "$150" [ref=e357]
+              - row [ref=e360]:
+                - cell "vimeo Vimeo Managed Retesting Collaboration" [ref=e361]:
+                  - generic [ref=e362]:
+                    - img "vimeo" [ref=e366]
+                    - generic [ref=e367]:
+                      - strong [ref=e371] [cursor=pointer]:
+                        - link "Vimeo" [ref=e373]:
+                          - /url: /vimeo?type=team
+                      - generic [ref=e374]:
+                        - generic [ref=e375]: Managed
+                        - generic [ref=e379]: Retesting
+                        - generic [ref=e382]: Collaboration
+                - cell "01 / 2015" [ref=e385]
+                - cell "1728" [ref=e386]
+                - cell "$100" [ref=e387]
+                - cell "$350-$500" [ref=e391]:
+                  - generic [ref=e392]:
+                    - generic [ref=e393]: $350
+                    - text: "-"
+                    - generic [ref=e395]: $500
+              - row [ref=e397]:
+                - cell "linkedin LinkedIn Managed Collaboration" [ref=e398]:
+                  - generic [ref=e399]:
+                    - img "linkedin" [ref=e403]
+                    - generic [ref=e404]:
+                      - strong [ref=e408] [cursor=pointer]:
+                        - link "LinkedIn" [ref=e410]:
+                          - /url: /linkedin?type=team
+                      - generic [ref=e411]:
+                        - generic [ref=e412]: Managed
+                        - generic [ref=e416]: Collaboration
+                - cell "05 / 2022" [ref=e419]
+                - cell "-" [ref=e420]
+                - cell "$100" [ref=e421]
+                - cell "$500" [ref=e425]
+              - row [ref=e428]:
+                - cell "priceline Priceline Managed Retesting Collaboration" [ref=e429]:
+                  - generic [ref=e430]:
+                    - img "priceline" [ref=e434]
+                    - generic [ref=e435]:
+                      - strong [ref=e439] [cursor=pointer]:
+                        - link "Priceline" [ref=e441]:
+                          - /url: /priceline?type=team
+                      - generic [ref=e442]:
+                        - generic [ref=e443]: Managed
+                        - generic [ref=e447]: Retesting
+                        - generic [ref=e450]: Collaboration
+                - cell "04 / 2019" [ref=e453]
+                - cell "644" [ref=e454]
+                - cell "$100" [ref=e455]
+                - cell "$250" [ref=e459]
+              - row [ref=e462]:
+                - cell "x X / xAI Retesting Collaboration" [ref=e463]:
+                  - generic [ref=e464]:
+                    - img "x" [ref=e468]
+                    - generic [ref=e469]:
+                      - strong [ref=e473] [cursor=pointer]:
+                        - link "X / xAI" [ref=e475]:
+                          - /url: /x?type=team
+                      - generic [ref=e476]:
+                        - generic [ref=e477]: Retesting
+                        - generic [ref=e480]: Collaboration
+                - cell "05 / 2014" [ref=e483]
+                - cell "1782" [ref=e484]
+                - cell "$100" [ref=e485]
+                - cell "$500-$560" [ref=e489]:
+                  - generic [ref=e490]:
+                    - generic [ref=e491]: $500
+                    - text: "-"
+                    - generic [ref=e493]: $560
+              - row [ref=e495]:
+                - cell "basecamp Basecamp Collaboration" [ref=e496]:
+                  - generic [ref=e497]:
+                    - img "basecamp" [ref=e501]
+                    - generic [ref=e502]:
+                      - strong [ref=e506] [cursor=pointer]:
+                        - link "Basecamp" [ref=e508]:
+                          - /url: /basecamp?type=team
+                      - generic [ref=e509]: Collaboration
+                - cell "10 / 2020" [ref=e513]
+                - cell "640" [ref=e514]
+                - cell "$100" [ref=e515]
+                - cell "$250-$337" [ref=e519]:
+                  - generic [ref=e520]:
+                    - generic [ref=e521]: $250
+                    - text: "-"
+                    - generic [ref=e523]: $337
+              - row [ref=e525]:
+                - cell "slack Slack Retesting Collaboration" [ref=e526]:
+                  - generic [ref=e527]:
+                    - img "slack" [ref=e531]
+                    - generic [ref=e532]:
+                      - strong [ref=e536] [cursor=pointer]:
+                        - link "Slack" [ref=e538]:
+                          - /url: /slack?type=team
+                      - generic [ref=e539]:
+                        - generic [ref=e540]: Retesting
+                        - generic [ref=e543]: Collaboration
+                - cell "02 / 2014" [ref=e546]
+                - cell "2381" [ref=e547]
+                - cell "$250" [ref=e548]
+                - cell "$500" [ref=e552]
+              - row [ref=e555]:
+                - cell "tinder Tinder Managed Retesting Collaboration" [ref=e556]:
+                  - generic [ref=e557]:
+                    - img "tinder" [ref=e561]
+                    - generic [ref=e562]:
+                      - strong [ref=e566] [cursor=pointer]:
+                        - link "Tinder" [ref=e568]:
+                          - /url: /tinder?type=team
+                      - generic [ref=e569]:
+                        - generic [ref=e570]: Managed
+                        - generic [ref=e574]: Retesting
+                        - generic [ref=e577]: Collaboration
+                - cell "09 / 2021" [ref=e580]
+                - cell "130" [ref=e581]
+                - cell "$250" [ref=e582]
+                - cell "$500" [ref=e586]
+              - row [ref=e589]:
+                - cell "coinbase Coinbase Managed Retesting Collaboration" [ref=e590]:
+                  - generic [ref=e591]:
+                    - img "coinbase" [ref=e595]
+                    - generic [ref=e596]:
+                      - strong [ref=e600] [cursor=pointer]:
+                        - link "Coinbase" [ref=e602]:
+                          - /url: /coinbase?type=team
+                      - generic [ref=e603]:
+                        - generic [ref=e604]: Managed
+                        - generic [ref=e608]: Retesting
+                        - generic [ref=e611]: Collaboration
+                - cell "03 / 2014" [ref=e614]
+                - cell "1226" [ref=e615]
+                - cell "$200" [ref=e616]
+                - cell "$200" [ref=e620]
+              - row [ref=e623]:
+                - cell "automattic Automattic Retesting Collaboration" [ref=e624]:
+                  - generic [ref=e625]:
+                    - img "automattic" [ref=e629]
+                    - generic [ref=e630]:
+                      - strong [ref=e634] [cursor=pointer]:
+                        - link "Automattic" [ref=e636]:
+                          - /url: /automattic?type=team
+                      - generic [ref=e637]:
+                        - generic [ref=e638]: Retesting
+                        - generic [ref=e641]: Collaboration
+                - cell "04 / 2014" [ref=e644]
+                - cell "-" [ref=e645]
+                - cell "$0" [ref=e646]
+                - cell "$100-$150" [ref=e650]:
+                  - generic [ref=e651]:
+                    - generic [ref=e652]: $100
+                    - text: "-"
+                    - generic [ref=e654]: $150
+              - row [ref=e656]:
+                - cell "att AT&T Managed Retesting" [ref=e657]:
+                  - generic [ref=e658]:
+                    - img "att" [ref=e662]
+                    - generic [ref=e663]:
+                      - strong [ref=e667] [cursor=pointer]:
+                        - link "AT&T" [ref=e669]:
+                          - /url: /att?type=team
+                      - generic [ref=e670]:
+                        - generic [ref=e671]: Managed
+                        - generic [ref=e675]: Retesting
+                - cell "07 / 2019" [ref=e678]
+                - cell "10564" [ref=e679]
+                - cell "$100" [ref=e680]
+                - cell "$300-$400" [ref=e684]:
+                  - generic [ref=e685]:
+                    - generic [ref=e686]: $300
+                    - text: "-"
+                    - generic [ref=e688]: $400
+              - row [ref=e690]:
+                - cell "gitlab GitLab Managed Retesting Collaboration" [ref=e691]:
+                  - generic [ref=e692]:
+                    - img "gitlab" [ref=e696]
+                    - generic [ref=e697]:
+                      - strong [ref=e701] [cursor=pointer]:
+                        - link "GitLab" [ref=e703]:
+                          - /url: /gitlab?type=team
+                      - generic [ref=e704]:
+                        - generic [ref=e705]: Managed
+                        - generic [ref=e709]: Retesting
+                        - generic [ref=e712]: Collaboration
+                - cell "02 / 2016" [ref=e715]
+                - cell "2308" [ref=e716]
+                - cell "$100" [ref=e717]
+                - cell "$1k-$1k" [ref=e721]:
+                  - generic [ref=e722]:
+                    - generic [ref=e723]: $1k
+                    - text: "-"
+                    - generic [ref=e725]: $1k
+              - row [ref=e727]:
+                - cell "greenhouse Greenhouse.io Managed Retesting Collaboration" [ref=e728]:
+                  - generic [ref=e729]:
+                    - img "greenhouse" [ref=e733]
+                    - generic [ref=e734]:
+                      - strong [ref=e738] [cursor=pointer]:
+                        - link "Greenhouse.io" [ref=e740]:
+                          - /url: /greenhouse?type=team
+                      - generic [ref=e741]:
+                        - generic [ref=e742]: Managed
+                        - generic [ref=e746]: Retesting
+                        - generic [ref=e749]: Collaboration
+                - cell "08 / 2014" [ref=e752]
+                - cell "251" [ref=e753]
+                - cell "$100" [ref=e754]
+                - cell "$100-$250" [ref=e758]:
+                  - generic [ref=e759]:
+                    - generic [ref=e760]: $100
+                    - text: "-"
+                    - generic [ref=e762]: $250
+              - row [ref=e764]:
+                - cell "uber Uber Managed Retesting Collaboration" [ref=e765]:
+                  - generic [ref=e766]:
+                    - img "uber" [ref=e770]
+                    - generic [ref=e771]:
+                      - strong [ref=e775] [cursor=pointer]:
+                        - link "Uber" [ref=e777]:
+                          - /url: /uber?type=team
+                      - generic [ref=e778]:
+                        - generic [ref=e779]: Managed
+                        - generic [ref=e783]: Retesting
+                        - generic [ref=e786]: Collaboration
+                - cell "03 / 2016" [ref=e789]
+                - cell "2700" [ref=e790]
+                - cell "$500" [ref=e791]
+                - cell "$500-$700" [ref=e795]:
+                  - generic [ref=e796]:
+                    - generic [ref=e797]: $500
+                    - text: "-"
+                    - generic [ref=e799]: $700
+              - row [ref=e801]:
+                - cell "coinmate CoinMate.io Collaboration" [ref=e802]:
+                  - generic [ref=e803]:
+                    - img "coinmate" [ref=e807]
+                    - generic [ref=e808]:
+                      - strong [ref=e812] [cursor=pointer]:
+                        - link "CoinMate.io" [ref=e814]:
+                          - /url: /coinmate?type=team
+                      - generic [ref=e815]: Collaboration
+                - cell "04 / 2026" [ref=e819]
+                - cell "82" [ref=e820]
+                - cell "$50" [ref=e821]
+                - cell "$50" [ref=e825]
+              - row [ref=e828]:
+                - cell "algolia Algolia Collaboration" [ref=e829]:
+                  - generic [ref=e830]:
+                    - img "algolia" [ref=e834]
+                    - generic [ref=e835]:
+                      - strong [ref=e839] [cursor=pointer]:
+                        - link "Algolia" [ref=e841]:
+                          - /url: /algolia?type=team
+                      - generic [ref=e842]: Collaboration
+                - cell "11 / 2015" [ref=e846]
+                - cell "333" [ref=e847]
+                - cell "$100" [ref=e848]
+                - cell "$100" [ref=e852]
+              - row [ref=e855]:
+                - cell "snapchat Snapchat Retesting Collaboration" [ref=e856]:
+                  - generic [ref=e857]:
+                    - img "snapchat" [ref=e861]
+                    - generic [ref=e862]:
+                      - strong [ref=e866] [cursor=pointer]:
+                        - link "Snapchat" [ref=e868]:
+                          - /url: /snapchat?type=team
+                      - generic [ref=e869]:
+                        - generic [ref=e870]: Retesting
+                        - generic [ref=e873]: Collaboration
+                - cell "04 / 2015" [ref=e876]
+                - cell "730" [ref=e877]
+                - cell "$250" [ref=e878]
+                - cell "$250-$500" [ref=e882]:
+                  - generic [ref=e883]:
+                    - generic [ref=e884]: $250
+                    - text: "-"
+                    - generic [ref=e886]: $500
+              - row [ref=e888]:
+                - cell "yelp Yelp Retesting Collaboration" [ref=e889]:
+                  - generic [ref=e890]:
+                    - img "yelp" [ref=e894]
+                    - generic [ref=e895]:
+                      - strong [ref=e899] [cursor=pointer]:
+                        - link "Yelp" [ref=e901]:
+                          - /url: /yelp?type=team
+                      - generic [ref=e902]:
+                        - generic [ref=e903]: Retesting
+                        - generic [ref=e906]: Collaboration
+                - cell "09 / 2016" [ref=e909]
+                - cell "541" [ref=e910]
+                - cell "$50" [ref=e911]
+                - cell "$300-$500" [ref=e915]:
+                  - generic [ref=e916]:
+                    - generic [ref=e917]: $300
+                    - text: "-"
+                    - generic [ref=e919]: $500
+              - row [ref=e921]:
+                - cell "scopely Scopely Managed Retesting Collaboration" [ref=e922]:
+                  - generic [ref=e923]:
+                    - img "scopely" [ref=e927]
+                    - generic [ref=e928]:
+                      - strong [ref=e932] [cursor=pointer]:
+                        - link "Scopely" [ref=e934]:
+                          - /url: /scopely?type=team
+                      - generic [ref=e935]:
+                        - generic [ref=e936]: Managed
+                        - generic [ref=e940]: Retesting
+                        - generic [ref=e943]: Collaboration
+                - cell "03 / 2021" [ref=e946]
+                - cell "415" [ref=e947]
+                - cell "$150" [ref=e948]
+                - cell "$900-$1k" [ref=e952]:
+                  - generic [ref=e953]:
+                    - generic [ref=e954]: $900
+                    - text: "-"
+                    - generic [ref=e956]: $1k
+              - row [ref=e958]:
+                - cell "ui Ubiquiti Inc. Managed Retesting" [ref=e959]:
+                  - generic [ref=e960]:
+                    - img "ui" [ref=e964]
+                    - generic [ref=e965]:
+                      - strong [ref=e969] [cursor=pointer]:
+                        - link "Ubiquiti Inc." [ref=e971]:
+                          - /url: /ui?type=team
+                      - generic [ref=e972]:
+                        - generic [ref=e973]: Managed
+                        - generic [ref=e977]: Retesting
+                - cell "03 / 2015" [ref=e980]
+                - cell "1732" [ref=e981]
+                - cell "$150" [ref=e982]
+                - cell "$172-$200" [ref=e986]:
+                  - generic [ref=e987]:
+                    - generic [ref=e988]: $172
+                    - text: "-"
+                    - generic [ref=e990]: $200
+              - row [ref=e992]:
+                - cell "airtable Airtable Managed Retesting Collaboration" [ref=e993]:
+                  - generic [ref=e994]:
+                    - img "airtable" [ref=e998]
+                    - generic [ref=e999]:
+                      - strong [ref=e1003] [cursor=pointer]:
+                        - link "Airtable" [ref=e1005]:
+                          - /url: /airtable?type=team
+                      - generic [ref=e1006]:
+                        - generic [ref=e1007]: Managed
+                        - generic [ref=e1011]: Retesting
+                        - generic [ref=e1014]: Collaboration
+                - cell "07 / 2018" [ref=e1017]
+                - cell "287" [ref=e1018]
+                - cell "$50" [ref=e1019]
+                - cell "$150-$200" [ref=e1023]:
+                  - generic [ref=e1024]:
+                    - generic [ref=e1025]: $150
+                    - text: "-"
+                    - generic [ref=e1027]: $200
+              - row [ref=e1029]:
+                - cell "bookingcom Booking.com Managed Retesting Collaboration" [ref=e1030]:
+                  - generic [ref=e1031]:
+                    - img "bookingcom" [ref=e1035]
+                    - generic [ref=e1036]:
+                      - strong [ref=e1040] [cursor=pointer]:
+                        - link "Booking.com" [ref=e1042]:
+                          - /url: /bookingcom?type=team
+                      - generic [ref=e1043]:
+                        - generic [ref=e1044]: Managed
+                        - generic [ref=e1048]: Retesting
+                        - generic [ref=e1051]: Collaboration
+                - cell "11 / 2023" [ref=e1054]
+                - cell "1560" [ref=e1055]
+                - cell "$100" [ref=e1056]
+                - cell "$500" [ref=e1060]
+          - status [ref=e1065]
+      - generic [ref=e1070]:
+        - generic [ref=e1071]: © HackerOne
+        - list [ref=e1072]:
+          - listitem [ref=e1073]:
+            - link "Opportunities" [ref=e1074] [cursor=pointer]:
+              - /url: /opportunities/all
+          - listitem [ref=e1075]:
+            - link "Security" [ref=e1076] [cursor=pointer]:
+              - /url: /security
+          - listitem [ref=e1077]:
+            - link "Leaderboard" [ref=e1078] [cursor=pointer]:
+              - /url: /leaderboard
+          - listitem [ref=e1079]:
+            - link "Blog" [ref=e1080] [cursor=pointer]:
+              - /url: https://www.hackerone.com/blog
+          - listitem [ref=e1081]:
+            - link "Status" [ref=e1082] [cursor=pointer]:
+              - /url: https://www.hackeronestatus.com/
+          - listitem [ref=e1083]:
+            - link "Docs" [ref=e1084] [cursor=pointer]:
+              - /url: https://docs.hackerone.com
+          - listitem [ref=e1085]:
+            - link "Support" [ref=e1086] [cursor=pointer]:
+              - /url: /auth/freshdesk_sso
+          - listitem [ref=e1087]:
+            - link "Disclosure Guidelines" [ref=e1088] [cursor=pointer]:
+              - /url: https://www.hackerone.com/disclosure-guidelines
+          - listitem [ref=e1089]:
+            - link "Press" [ref=e1090] [cursor=pointer]:
+              - /url: https://www.hackerone.com/press
+          - listitem [ref=e1091]:
+            - link "Privacy" [ref=e1092] [cursor=pointer]:
+              - /url: https://www.hackerone.com/privacy
+          - listitem [ref=e1093]:
+            - link "Terms" [ref=e1094] [cursor=pointer]:
+              - /url: https://www.hackerone.com/terms
+          - listitem [ref=e1095]:
+            - link [ref=e1096] [cursor=pointer]:
+              - /url: https://x.com/hacker0x01
+              - img "X" [ref=e1097]

@@ -1,0 +1,20 @@
+.venv/
+node_modules/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Research data: never commit
+state/*
+!state/.gitkeep
+evidence/*
+!evidence/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Real program configs and policy copies stay local; only templates are tracked
+programs/*/*
+!programs/*/_template
+!programs/*/README.md

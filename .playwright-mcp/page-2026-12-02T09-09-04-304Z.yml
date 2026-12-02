@@ -1,0 +1,451 @@
+- generic [ref=f8e6]:
+  - banner [ref=f8e7]:
+    - generic [ref=f8e8]:
+      - link "Skip to main content >" [ref=f8e10] [cursor=pointer]:
+        - /url: "#main-content"
+      - generic [ref=f8e11]:
+        - link "Go back to homepage" [ref=f8e13] [cursor=pointer]:
+          - /url: /
+          - img "Hackerone logo" [ref=f8e14]
+        - generic [ref=f8e16]:
+          - link [ref=f8e19] [cursor=pointer]:
+            - /url: /hacktivity/overview
+          - link [ref=f8e26] [cursor=pointer]:
+            - /url: /opportunities/all
+          - link [ref=f8e33] [cursor=pointer]:
+            - /url: /directory/programs
+          - link [ref=f8e40] [cursor=pointer]:
+            - /url: /leaderboard
+    - generic [ref=f8e45]:
+      - link [ref=f8e46] [cursor=pointer]:
+        - /url: https://www.hackerone.com
+        - strong [ref=f8e52]: Learn more about HackerOne
+      - link "Log in" [ref=f8e54] [cursor=pointer]:
+        - /url: /users/sign_in
+  - main [ref=f8e57]:
+    - generic [ref=f8e59]:
+      - tree [ref=f8e61]:
+        - button [ref=f8e63] [cursor=pointer]:
+          - img "collapse menu" [ref=f8e64]:
+            - img "collapse menu" [ref=f8e805]
+        - generic [ref=f8e69]:
+          - treeitem "Security page" [expanded] [ref=f8e70] [cursor=pointer]
+          - group [ref=f8e73]:
+            - treeitem "Program guidelines" [ref=f8e74] [cursor=pointer]
+            - treeitem "Scope" [active] [selected] [ref=f8e76] [cursor=pointer]
+            - treeitem "Hacktivity" [ref=f8e78] [cursor=pointer]
+            - treeitem "Thanks" [ref=f8e80] [cursor=pointer]
+            - treeitem "Updates" [ref=f8e82] [cursor=pointer]
+            - treeitem "Collaborators" [ref=f8e84] [cursor=pointer]
+      - generic [ref=f8e86]:
+        - generic [ref=f8e807]:
+          - generic [ref=f8e810]:
+            - generic [ref=f8e811]:
+              - generic [ref=f8e812]:
+                - generic [ref=f8e813]: Search
+                - generic [ref=f8e815]:
+                  - img "Search" [ref=f8e817]:
+                    - img "Search" [ref=f8e819]
+                  - searchbox "Search" [ref=f8e822]
+              - generic [ref=f8e823]:
+                - generic [ref=f8e824]: Scope
+                - generic [ref=f8e829]:
+                  - generic [ref=f8e830]:
+                    - generic [ref=f8e831]: All scopes
+                    - combobox [ref=f8e833]
+                  - generic [aria-hidden] [ref=f8e835] [cursor=pointer]
+              - generic [ref=f8e838]:
+                - generic [ref=f8e839]: Maximum severity
+                - generic [ref=f8e844]:
+                  - generic [ref=f8e845]:
+                    - generic [ref=f8e846]: Any
+                    - combobox [ref=f8e848]
+                  - generic [aria-hidden] [ref=f8e850] [cursor=pointer]
+              - generic [ref=f8e853]:
+                - generic [ref=f8e854]: Bounty eligibility
+                - generic [ref=f8e859]:
+                  - generic [ref=f8e860]:
+                    - generic [ref=f8e861]: All
+                    - combobox [ref=f8e863]
+                  - generic [aria-hidden] [ref=f8e865] [cursor=pointer]
+              - button [ref=f8e869] [cursor=pointer]:
+                - img "Toggle extra filters" [ref=f8e870]:
+                  - img "Toggle extra filters" [ref=f8e872]
+            - generic [ref=f8e875]:
+              - link "Download Burp Suite Project Configuration File" [ref=f8e878] [cursor=pointer]:
+                - /url: ../teams/doppler/assets/download_burp_project_file.json
+              - link "Download CSV" [ref=f8e881] [cursor=pointer]:
+                - /url: ../teams/doppler/assets/download_csv.csv
+              - generic [ref=f8e882]: 1-12 of 12
+            - table [ref=f8e887]:
+              - rowgroup [ref=f8e888]:
+                - row [ref=f8e889]:
+                  - columnheader "Asset name" [ref=f8e890] [cursor=pointer]:
+                    - strong [ref=f8e891]: Asset name
+                  - columnheader "Type" [ref=f8e898] [cursor=pointer]:
+                    - strong [ref=f8e899]: Type
+                  - columnheader "Coverage" [ref=f8e906] [cursor=pointer]:
+                    - strong [ref=f8e907]: Coverage
+                  - columnheader "Max. severity" [ref=f8e914] [cursor=pointer]:
+                    - strong [ref=f8e915]: Max. severity
+                  - columnheader "Bounty" [ref=f8e922] [cursor=pointer]:
+                    - strong [ref=f8e923]: Bounty
+                  - columnheader "Last update" [ref=f8e930] [cursor=pointer]:
+                    - strong [ref=f8e931]: Last update
+                  - columnheader "Resolved Reports" [ref=f8e938] [cursor=pointer]:
+                    - strong [ref=f8e939]:
+                      - generic [ref=f8e940]: Resolved Reports
+              - rowgroup [ref=f8e951]:
+                - row [ref=f8e952]:
+                  - cell "share.doppler.com Only submissions for vulnerabilities that permit access to shared secrets or otherwise bypass secret access controls are eligible for bounty on share.doppler.com. Please do not send submissions such as lack of CAPTCHA or rate limiting." [ref=f8e953]:
+                    - strong [ref=f8e955]: share.doppler.com
+                    - generic [ref=f8e956]:
+                      - generic [ref=f8e957]: Only submissions for vulnerabilities that permit access to shared secrets or otherwise bypass secret access controls are eligible for bounty on share.doppler.com.
+                      - generic [ref=f8e958]: Please do not send submissions such as lack of CAPTCHA or rate limiting.
+                  - cell "Domain" [ref=f8e959]
+                  - cell "In scope" [ref=f8e960]
+                  - cell "Critical" [ref=f8e966]
+                  - cell "Eligible" [ref=f8e976]
+                  - cell "Dec 15, 2022" [ref=f8e980]
+                  - cell "1 (2%)" [ref=f8e982]
+                - row [ref=f8e984]:
+                  - 'cell "https://github.com/DopplerHQ/cli The Doppler CLI is the primary agent for retrieving secrets and executing your applications. It communicates with the Doppler API, which is also in scope. You can read more about the CLI on our Docs hub, or Install it and give it a spin. Notable commands we''re especially interested in: doppler login: orchestrates the auth flow doppler run: executes the specified process with secrets injected as environment variables doppler update: installs the latest CLI Build instructions can be found on GitHub and only require installing go. Go" [ref=f8e985]':
+                    - strong [ref=f8e987]: https://github.com/DopplerHQ/cli
+                    - generic [ref=f8e988]:
+                      - generic [ref=f8e989]:
+                        - text: The Doppler CLI is the primary agent for retrieving secrets and executing your applications. It communicates with the Doppler API, which is also in scope. You can read more about the CLI on our
+                        - link "Docs hub" [ref=f8e990] [cursor=pointer]:
+                          - /url: https://docs.doppler.com/docs/cli
+                        - text: ", or"
+                        - link "Install" [ref=f8e991] [cursor=pointer]:
+                          - /url: https://cli.doppler.com/download
+                        - text: it and give it a spin.
+                      - generic [ref=f8e992]: "Notable commands we're especially interested in:"
+                      - list [ref=f8e993]:
+                        - listitem [ref=f8e994]:
+                          - code [ref=f8e995]: doppler login
+                          - text: ": orchestrates the auth flow"
+                        - listitem [ref=f8e996]:
+                          - code [ref=f8e997]: doppler run
+                          - text: ": executes the specified process with secrets injected as environment variables"
+                        - listitem [ref=f8e998]:
+                          - code [ref=f8e999]: doppler update
+                          - text: ": installs the latest CLI"
+                      - generic [ref=f8e1000]:
+                        - text: Build instructions can be found on
+                        - link "GitHub" [ref=f8e1001] [cursor=pointer]:
+                          - /url: https://github.com/DopplerHQ/cli/blob/master/BUILD.md
+                        - text: and only require installing
+                        - code [ref=f8e1002]: go
+                        - text: .
+                    - generic [ref=f8e1003]: Go
+                  - cell "Source code" [ref=f8e1010]
+                  - cell "In scope" [ref=f8e1011]
+                  - cell "Critical" [ref=f8e1017]
+                  - cell "Eligible" [ref=f8e1027]
+                  - cell "Dec 15, 2022" [ref=f8e1031]
+                  - cell "1 (2%)" [ref=f8e1033]
+                - row [ref=f8e1035]:
+                  - cell "doppler.team This domain hosts our internal tools for managing Workplace plans and features. It does not provide access to user secrets. Access is protected via Cloudflare Access. Users must authenticate with a valid GSuite account, and must additionally be on the Admin allowlist. For this asset, we're especially interested in any bypass of our access controls. Cloudflare Cloudflare WAF Express Google Cloud Platform JavaScript Node.js PostgresSQL" [ref=f8e1036]:
+                    - strong [ref=f8e1038]: doppler.team
+                    - generic [ref=f8e1039]:
+                      - generic [ref=f8e1040]: This domain hosts our internal tools for managing Workplace plans and features. It does not provide access to user secrets.
+                      - generic [ref=f8e1041]: Access is protected via Cloudflare Access. Users must authenticate with a valid GSuite account, and must additionally be on the Admin allowlist. For this asset, we're especially interested in any bypass of our access controls.
+                    - generic [ref=f8e1042]:
+                      - generic [ref=f8e1043]: Cloudflare
+                      - generic [ref=f8e1049]: Cloudflare WAF
+                      - generic [ref=f8e1055]: Express
+                      - generic [ref=f8e1061]: Google Cloud Platform
+                      - generic [ref=f8e1067]: JavaScript
+                      - generic [ref=f8e1073]: Node.js
+                      - generic [ref=f8e1079]: PostgresSQL
+                  - cell "Domain" [ref=f8e1085]
+                  - cell "In scope" [ref=f8e1086]
+                  - cell "Critical" [ref=f8e1092]
+                  - cell "Eligible" [ref=f8e1102]
+                  - cell "Dec 15, 2022" [ref=f8e1106]
+                  - cell "1 (2%)" [ref=f8e1108]
+                - row [ref=f8e1110]:
+                  - cell "doppler This is the pre-built binary based on the Doppler CLI source code (also in scope). You can find all builds on cli.doppler.com or on GitHub. The CLI can be installed via brew, scoop, apt, yum, sh + curl/wget, and more. Go" [ref=f8e1111]:
+                    - strong [ref=f8e1113]: doppler
+                    - generic [ref=f8e1114]:
+                      - generic [ref=f8e1115]:
+                        - text: This is the pre-built binary based on the Doppler CLI
+                        - link "source code" [ref=f8e1116] [cursor=pointer]:
+                          - /url: https://github.com/DopplerHQ/cli
+                        - text: (also in scope). You can find all builds on
+                        - link "cli.doppler.com" [ref=f8e1117] [cursor=pointer]:
+                          - /url: https://cli.doppler.com/download
+                        - text: or on
+                        - link "GitHub" [ref=f8e1118] [cursor=pointer]:
+                          - /url: https://github.com/DopplerHQ/cli/releases
+                        - text: .
+                      - generic [ref=f8e1119]:
+                        - text: The CLI can be installed via brew, scoop, apt, yum, sh + curl/wget, and
+                        - link "more" [ref=f8e1120] [cursor=pointer]:
+                          - /url: https://github.com/DopplerHQ/cli/blob/master/INSTALL.md
+                        - text: .
+                    - generic [ref=f8e1121]: Go
+                  - cell "Executable" [ref=f8e1128]
+                  - cell "In scope" [ref=f8e1129]
+                  - cell "Critical" [ref=f8e1135]
+                  - cell "Eligible" [ref=f8e1145]
+                  - cell "Dec 15, 2022" [ref=f8e1149]
+                  - cell "5 (11%)" [ref=f8e1151]
+                - row [ref=f8e1153]:
+                  - 'cell "dashboard.doppler.com This web app provides the ability to view and manage your secrets, team members, and account. You can read about additional functionality in our docs. Supported auth methods: Email/password. Optional: Authy/OTP MFA and/or WebAuthn Google Auth SAML SSO Auth0 Cloudflare Cloudflare WAF Express Google Authenticator Google Cloud Platform JavaScript Node.js PostgresSQL Redis Yubico" [ref=f8e1154]':
+                    - strong [ref=f8e1156]: dashboard.doppler.com
+                    - generic [ref=f8e1157]:
+                      - generic [ref=f8e1158]:
+                        - text: This web app provides the ability to view and manage your secrets, team members, and account. You can read about additional functionality in our
+                        - link "docs" [ref=f8e1159] [cursor=pointer]:
+                          - /url: https://docs.doppler.com/
+                        - text: .
+                      - generic [ref=f8e1160]: "Supported auth methods:"
+                      - list [ref=f8e1161]:
+                        - listitem [ref=f8e1162]: "Email/password. Optional: Authy/OTP MFA and/or WebAuthn"
+                        - listitem [ref=f8e1163]: Google Auth
+                        - listitem [ref=f8e1164]: SAML SSO
+                    - generic [ref=f8e1165]:
+                      - generic [ref=f8e1166]: Auth0
+                      - generic [ref=f8e1172]: Cloudflare
+                      - generic [ref=f8e1178]: Cloudflare WAF
+                      - generic [ref=f8e1184]: Express
+                      - generic [ref=f8e1190]: Google Authenticator
+                      - generic [ref=f8e1196]: Google Cloud Platform
+                      - generic [ref=f8e1202]: JavaScript
+                      - generic [ref=f8e1208]: Node.js
+                      - generic [ref=f8e1214]: PostgresSQL
+                      - generic [ref=f8e1220]: Redis
+                      - generic [ref=f8e1226]: Yubico
+                  - cell "Domain" [ref=f8e1232]
+                  - cell "In scope" [ref=f8e1233]
+                  - cell "Critical" [ref=f8e1239]
+                  - cell "Eligible" [ref=f8e1249]
+                  - cell "Dec 15, 2022" [ref=f8e1253]
+                  - cell "28 (64%)" [ref=f8e1255]
+                - row [ref=f8e1257]:
+                  - cell "api.doppler.com This domain hosts our public API. It's used by the Doppler CLI as well as by customers directly. All APIs and supported auth schemes are documented in our Docs hub. Cloudflare Cloudflare WAF Express Google Cloud Platform JavaScript Node.js PostgresSQL Redis" [ref=f8e1258]:
+                    - strong [ref=f8e1260]: api.doppler.com
+                    - generic [ref=f8e1262]:
+                      - text: This domain hosts our public API. It's used by the Doppler CLI as well as by customers directly. All APIs and supported auth schemes are
+                      - link "documented" [ref=f8e1263] [cursor=pointer]:
+                        - /url: https://docs.doppler.com/reference
+                      - text: in our Docs hub.
+                    - generic [ref=f8e1264]:
+                      - generic [ref=f8e1265]: Cloudflare
+                      - generic [ref=f8e1271]: Cloudflare WAF
+                      - generic [ref=f8e1277]: Express
+                      - generic [ref=f8e1283]: Google Cloud Platform
+                      - generic [ref=f8e1289]: JavaScript
+                      - generic [ref=f8e1295]: Node.js
+                      - generic [ref=f8e1301]: PostgresSQL
+                      - generic [ref=f8e1307]: Redis
+                  - cell "Domain" [ref=f8e1313]
+                  - cell "In scope" [ref=f8e1314]
+                  - cell "Critical" [ref=f8e1320]
+                  - cell "Eligible" [ref=f8e1330]
+                  - cell "Dec 15, 2022" [ref=f8e1334]
+                  - cell "3 (7%)" [ref=f8e1336]
+                - row [ref=f8e1338]:
+                  - cell "support.doppler.com This is our support hub hosted on Zendesk." [ref=f8e1339]:
+                    - strong [ref=f8e1341]: support.doppler.com
+                    - generic [ref=f8e1342]: This is our support hub hosted on Zendesk.
+                  - cell "Domain" [ref=f8e1344]
+                  - cell "Out of scope" [ref=f8e1345]
+                  - cell "None" [ref=f8e1351]
+                  - cell "Ineligible" [ref=f8e1361]
+                  - cell "Dec 15, 2022" [ref=f8e1365]
+                  - cell "0 (0%)" [ref=f8e1367]
+                - row [ref=f8e1369]:
+                  - cell "https://github.com/DopplerHQ/awesome-bots This is a public collection of resources maintained by the community." [ref=f8e1370]:
+                    - strong [ref=f8e1372]: https://github.com/DopplerHQ/awesome-bots
+                    - generic [ref=f8e1373]: This is a public collection of resources maintained by the community.
+                  - cell "Other" [ref=f8e1375]
+                  - cell "Out of scope" [ref=f8e1376]
+                  - cell "None" [ref=f8e1382]
+                  - cell "Ineligible" [ref=f8e1392]
+                  - cell "Feb 27, 2023" [ref=f8e1396]
+                  - cell "0 (0%)" [ref=f8e1398]
+                - row [ref=f8e1400]:
+                  - cell "http://calendly.com/doppler/enterprise Please do not attempt to test the Doppler calendly integration" [ref=f8e1401]:
+                    - strong [ref=f8e1403]: http://calendly.com/doppler/enterprise
+                    - generic [ref=f8e1404]: Please do not attempt to test the Doppler calendly integration
+                  - cell "URL" [ref=f8e1406]
+                  - cell "Out of scope" [ref=f8e1407]
+                  - cell "None" [ref=f8e1413]
+                  - cell "Ineligible" [ref=f8e1423]
+                  - cell "Dec 15, 2022" [ref=f8e1427]
+                  - cell "0 (0%)" [ref=f8e1429]
+                - row [ref=f8e1431]:
+                  - cell "doppler.com This is our marketing website built on Webflow." [ref=f8e1432]:
+                    - strong [ref=f8e1434]: doppler.com
+                    - generic [ref=f8e1435]: This is our marketing website built on Webflow.
+                  - cell "Domain" [ref=f8e1437]
+                  - cell "Out of scope" [ref=f8e1438]
+                  - cell "None" [ref=f8e1444]
+                  - cell "Ineligible" [ref=f8e1454]
+                  - cell "Dec 15, 2022" [ref=f8e1458]
+                  - cell "0 (0%)" [ref=f8e1460]
+                - row [ref=f8e1462]:
+                  - cell "docs.doppler.com This subdomain points to our docs hosted on ReadMe." [ref=f8e1463]:
+                    - strong [ref=f8e1465]: docs.doppler.com
+                    - generic [ref=f8e1466]: This subdomain points to our docs hosted on ReadMe.
+                  - cell "Domain" [ref=f8e1468]
+                  - cell "Out of scope" [ref=f8e1469]
+                  - cell "None" [ref=f8e1475]
+                  - cell "Ineligible" [ref=f8e1485]
+                  - cell "Dec 15, 2022" [ref=f8e1489]
+                  - cell "0 (0%)" [ref=f8e1491]
+                - row [ref=f8e1493]:
+                  - cell "community.doppler.com This is our community hub hosted on Discourse." [ref=f8e1494]:
+                    - strong [ref=f8e1496]: community.doppler.com
+                    - generic [ref=f8e1497]: This is our community hub hosted on Discourse.
+                  - cell "Domain" [ref=f8e1499]
+                  - cell "Out of scope" [ref=f8e1500]
+                  - cell "None" [ref=f8e1506]
+                  - cell "Ineligible" [ref=f8e1516]
+                  - cell "Dec 15, 2022" [ref=f8e1520]
+                  - cell "0 (0%)" [ref=f8e1522]
+            - generic [ref=f8e1524]: 1-12 of 12
+          - generic [ref=f8e1528]:
+            - button [ref=f8e1529] [cursor=pointer]:
+              - img "Collapse sidebar" [ref=f8e1530]:
+                - img "Collapse sidebar" [ref=f8e1532]
+            - generic [ref=f8e1537]:
+              - generic [ref=f8e1538]:
+                - generic [ref=f8e1539]:
+                  - img "doppler" [ref=f8e1543]
+                  - generic [ref=f8e1544]: Doppler
+                - generic [ref=f8e1546]:
+                  - generic [ref=f8e1547]:
+                    - link "https://www.doppler.com" [ref=f8e1548] [cursor=pointer]:
+                      - /url: https://www.doppler.com
+                    - link "@doppler" [ref=f8e1549] [cursor=pointer]:
+                      - /url: https://x.com/doppler
+                  - generic [ref=f8e1550]: Doppler is the multi-cloud SecretOps Platform developers and security teams trust to provide secrets management at enterprise scale.
+                  - generic [ref=f8e1551]:
+                    - text: Bounty
+                    - generic [ref=f8e1552]: launched in Dec 2022
+                - generic [ref=f8e1555]:
+                  - text: "Response efficiency: 89%"
+                  - img "Response efficiency calculation information" [ref=f8e1558] [cursor=pointer]:
+                    - img "Response efficiency calculation information" [ref=f8e1560]
+              - generic [ref=f8e1562]:
+                - link "upload Submit report" [ref=f8e1565] [cursor=pointer]:
+                  - /url: /doppler/reports/new?type=team&report_type=vulnerability
+                  - img "upload" [ref=f8e1566]:
+                    - img "upload" [ref=f8e1568]
+                  - generic [ref=f8e1570]: Submit report
+                - generic [ref=f8e1572]:
+                  - heading "Rewards" [level=1] [ref=f8e1573]
+                  - table [ref=f8e1576]:
+                    - row [ref=f8e1578]:
+                      - columnheader "Severity" [ref=f8e1579]:
+                        - paragraph [ref=f8e1583]: Severity
+                      - columnheader "Rewards" [ref=f8e1584]:
+                        - paragraph [ref=f8e1588]: Rewards
+                    - generic [ref=f8e1589]:
+                      - row [ref=f8e1590]:
+                        - cell "Low 73.81% submissions" [ref=f8e1591]:
+                          - generic [ref=f8e1593]:
+                            - generic [ref=f8e1594]: Low
+                            - paragraph [ref=f8e1599]:
+                              - generic [ref=f8e1600]: 73.81% submissions
+                        - cell "$250" [ref=f8e1601]
+                      - row [ref=f8e1604]:
+                        - cell "Medium 19.05% submissions" [ref=f8e1605]:
+                          - generic [ref=f8e1607]:
+                            - generic [ref=f8e1608]: Medium
+                            - paragraph [ref=f8e1613]:
+                              - generic [ref=f8e1614]: 19.05% submissions
+                        - cell "$750" [ref=f8e1615]
+                      - row [ref=f8e1618]:
+                        - cell "High 4.76% submissions" [ref=f8e1619]:
+                          - generic [ref=f8e1621]:
+                            - generic [ref=f8e1622]: High
+                            - paragraph [ref=f8e1627]:
+                              - generic [ref=f8e1628]: 4.76% submissions
+                        - cell "$2,500" [ref=f8e1629]
+                      - row [ref=f8e1632]:
+                        - cell "Critical 2.38% submissions" [ref=f8e1633]:
+                          - generic [ref=f8e1635]:
+                            - generic [ref=f8e1636]: Critical
+                            - paragraph [ref=f8e1641]:
+                              - generic [ref=f8e1642]: 2.38% submissions
+                        - cell "$10,000" [ref=f8e1643]
+                - generic [ref=f8e1646]:
+                  - heading "Stats" [level=1] [ref=f8e1647]
+                  - table [ref=f8e1648]:
+                    - rowgroup [ref=f8e1649]:
+                      - row [ref=f8e1650]:
+                        - cell "Total bounties paid" [ref=f8e1651]
+                        - cell "$36,375" [ref=f8e1652]
+                      - row [ref=f8e1655]:
+                        - cell "Average bounty" [ref=f8e1656]
+                        - cell "$250" [ref=f8e1657]
+                      - row [ref=f8e1660]:
+                        - cell "Top bounty range" [ref=f8e1661]
+                        - cell "$750 - $20,000" [ref=f8e1662]:
+                          - generic [ref=f8e1663]:
+                            - generic [ref=f8e1664]: $750
+                            - text: "-"
+                            - generic [ref=f8e1666]: $20,000
+                      - row [ref=f8e1668]:
+                        - cell "Bounties paid | 90 days" [ref=f8e1669]
+                        - cell "-" [ref=f8e1670]
+                      - row [ref=f8e1672]:
+                        - cell "Reports received | 90 days" [ref=f8e1673]
+                        - cell "484" [ref=f8e1674]
+                      - row [ref=f8e1675]:
+                        - cell "Last report resolved" [ref=f8e1676]
+                        - cell "3 months ago" [ref=f8e1677]
+                      - row [ref=f8e1678]:
+                        - cell "Reports resolved" [ref=f8e1679]
+                        - cell "44" [ref=f8e1680]
+                      - row [ref=f8e1681]:
+                        - cell "Hackers thanked" [ref=f8e1682]
+                        - cell "45" [ref=f8e1683]
+                      - row [ref=f8e1684]:
+                        - cell "Assets In Scope" [ref=f8e1685]
+                        - cell "6" [ref=f8e1686]
+        - generic [ref=f8e761]:
+          - generic [ref=f8e762]: © HackerOne
+          - list [ref=f8e763]:
+            - listitem [ref=f8e764]:
+              - link "Opportunities" [ref=f8e765] [cursor=pointer]:
+                - /url: /opportunities/all
+            - listitem [ref=f8e766]:
+              - link "Security" [ref=f8e767] [cursor=pointer]:
+                - /url: /security
+            - listitem [ref=f8e768]:
+              - link "Leaderboard" [ref=f8e769] [cursor=pointer]:
+                - /url: /leaderboard
+            - listitem [ref=f8e770]:
+              - link "Blog" [ref=f8e771] [cursor=pointer]:
+                - /url: https://www.hackerone.com/blog
+            - listitem [ref=f8e772]:
+              - link "Status" [ref=f8e773] [cursor=pointer]:
+                - /url: https://www.hackeronestatus.com/
+            - listitem [ref=f8e774]:
+              - link "Docs" [ref=f8e775] [cursor=pointer]:
+                - /url: https://docs.hackerone.com
+            - listitem [ref=f8e776]:
+              - link "Support" [ref=f8e777] [cursor=pointer]:
+                - /url: /auth/freshdesk_sso
+            - listitem [ref=f8e778]:
+              - link "Disclosure Guidelines" [ref=f8e779] [cursor=pointer]:
+                - /url: https://www.hackerone.com/disclosure-guidelines
+            - listitem [ref=f8e780]:
+              - link "Press" [ref=f8e781] [cursor=pointer]:
+                - /url: https://www.hackerone.com/press
+            - listitem [ref=f8e782]:
+              - link "Privacy" [ref=f8e783] [cursor=pointer]:
+                - /url: https://www.hackerone.com/privacy
+            - listitem [ref=f8e784]:
+              - link "Terms" [ref=f8e785] [cursor=pointer]:
+                - /url: https://www.hackerone.com/terms
+            - listitem [ref=f8e786]:
+              - link [ref=f8e787] [cursor=pointer]:
+                - /url: https://x.com/hacker0x01
+                - img "X" [ref=f8e788]

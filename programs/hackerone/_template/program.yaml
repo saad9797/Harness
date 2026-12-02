@@ -1,0 +1,41 @@
+# HackerOne program configuration TEMPLATE.
+# Copy this folder to programs/hackerone/<handle>/ and fill EVERY value from the program's
+# own policy page. Nothing here is a default: the loader refuses any file that still contains
+# REPLACE_ME, a '<...>' placeholder, status other than 'active', or policy_reviewed != true.
+# Do not guess scope, headers, or limits. If the policy does not say, ask the program.
+schema_version: 1
+
+program:
+  platform: hackerone
+  handle: REPLACE_ME            # the program's handle/slug on the platform
+  name: REPLACE_ME
+  policy_url: REPLACE_ME        # link to the policy page you copied the rules from
+  status: unconfigured          # set to 'active' ONLY after filling in everything below
+  policy_reviewed: false        # set to true ONLY after you have read the full policy
+
+scope:
+  # Schemes you are allowed to test. Typically https only; add http only if the policy says so.
+  allowed_schemes: [REPLACE_ME]
+  # One entry per in-scope asset exactly as the policy lists it. Forms:
+  #   - app.example.com                       # exact host
+  #   - {host: "*.example.com"}               # any subdomain (NOT the apex itself)
+  #   - {host: api.example.com, path_prefix: /v2}   # restrict to a path subtree
+  #   - {host: example.com, ports: [8443], schemes: [https]}
+  in_scope:
+    - REPLACE_ME
+  # Everything the policy excludes. Exclusions always win over in_scope.
+  out_of_scope: []
+
+testing:
+  # All limits come from the program policy. Use the policy's number, not a guess.
+  rate_limit_rps: REPLACE_ME        # requests per second (number)
+  max_concurrency: REPLACE_ME       # simultaneous requests (integer)
+  timeout_seconds: REPLACE_ME
+  max_redirects: REPLACE_ME
+  max_response_bytes: REPLACE_ME
+  # max_requests: REPLACE_ME        # optional hard budget per client session
+  allowed_methods: [REPLACE_ME]     # e.g. read-only methods unless the policy allows more
+  user_agent: REPLACE_ME            # exactly what the policy asks for, if anything
+  # Headers the program REQUIRES on all test traffic (e.g. researcher identification).
+  # Leave empty unless the policy states one; never invent a value.
+  required_headers: {}
